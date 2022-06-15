@@ -1,0 +1,84 @@
+body { 
+    margin-top: 20px;
+    background-color: lightgrey;
+    height: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+*:focus {
+    outline: none;
+}
+
+
+input[type="file"] {
+    display: none;
+}
+
+label {
+    box-sizing: border-box;
+    width: 98px;
+    height: 28px;
+    background-color: black;
+    color: white;
+    border: 1px solid #3498db;
+    background-color: black;
+    color: white;
+    /* padding: 4px; */
+    border-radius: 2px;
+}
+
+label:hover {
+    background-color: #566573;
+    transform: scale(1.1);
+}
+
+.picbtn {
+    margin-top: 15px;
+}
+.btn1{
+    border-radius: 4px;
+    width: 100px !important;
+    height: 35px;
+}
+
+
+
+/* .box{
+box-sizing: border-box;
+width: 153px;
+height: 153px;
+border:2px solid #3498db;
+box-shadow: -3px -3px 7px #ffffff73,
+3px 3px 5px rgba(94,104,121,0.288);
+border-radius: 50%;
+background-color: black;
+margin-top: 50px;
+overflow: hidden;
+transition: all 1s;
+} */
+
+/* hr {
+    width: 500px;
+    line-height: 20px;
+    margin: 10px 10px 10px 10px;
+} */
+
+/* input[type="text"]{
+margin-top: 25px;
+} */
+/* ul li:hover a {
+    padding-left: 50px;
+} */
+
+/* *:focus {
+    outline: none;
+} */
+
+/* @import url('https://fonts.googleapis.com/css?family=Montserrat:600|Open+Sans:600&display=swap'); */

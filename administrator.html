@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator</title>
+
+    <link rel="stylesheet" href="administratorStyle.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<style>
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        padding: 12px 16px;
+        z-index: 1;
+    }
+    
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+</style>
+
+<body>
+
+
+    <section class="grid1">
+
+
+        <div id="mySidenav" class="sidenav">
+
+            <p class="logo">
+                <span>F</span>ilm <span>F</span>eeds
+            </p>
+            <a href="DashBoard.html" class="icon-a">Dashboard</a>
+
+
+            <a href="reportlist.html" class="icon-a">Report Lists</a>
+
+
+
+            <a href="administrator.html" class="icon-a">Administrator</a>
+
+
+        </div>
+
+        <div id="main">
+
+            <div class="head">
+                <div class="col-div-6">
+                    <span style="font-size: 30px; cursor: pointer;color: black;" class="nav">&#9776;Admin</span>
+                    <span style="font-size: 30px; cursor: pointer;color: black;" class="nav2">&#9776;Admin</span>
+                </div>
+                <div class="col-div-6">
+
+
+                    <div id="option" class="profile dropdown">
+                        <p>
+                            <img src="icon.png" alt="icon" id="option" class="pro-img"> Admin <span>Profile</span>
+                        </p>
+                        <div class="dropdown-content">
+                            <p>Sign Out</p>
+                        </div>
+
+
+
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+
+
+            <div class="content-table">
+
+                <table>
+                    <tr>
+                        <th>Admin Name</th>
+                        <th>Role</th>
+
+
+                    </tr>
+                    <tr>
+                        <td>Chencho Dema</td>
+                        <td>Document Researcher</td>
+
+
+                    </tr>
+                    <tr>
+                        <td>Karma Tshewang</td>
+                        <td>Front-end Developer</td>
+
+
+                    </tr>
+                    <tr>
+                        <td>Lhaki Dema</td>
+                        <td>Front-end Developer</td>
+
+
+                    </tr>
+                    <tr>
+                        <td>Phuentsho Wangyel</td>
+                        <td>Back-end Developer</td>
+
+
+                    </tr>
+                    <tr>
+                        <td>Yeshi Jimba</td>
+                        <td>Front-end Developer</td>
+
+
+                    </tr>
+
+
+                </table>
+            </div>
+
+
+    </section>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+    <script>
+        $(".nav").click(function() {
+            $("#mySidenav").css('width', '70px');
+            $("#main").css('margin-left', '70px');
+            $(".logo").css('visibility', 'hidden');
+            $(".logo span").css('visibility', 'visible');
+            $(".logo span").css('margin-left', '-10px');
+            $(".icon-a").css('visibility', 'hidden');
+            $("icons").css('visibility', 'visible');
+            $(".icons").css('margin-left', '-8px');
+            $(".nav").css('display', 'none');
+            $(".nav2").css('display', 'block');
+        })
+
+        $(".nav2").click(function() {
+            $("#mySidenav").css('width', '300px');
+            $("#main").css('margin-left', '300px');
+            $(".logo").css('visibility', 'visible');
+            $(".logo span").css('visibility', 'visible');
+            $(".icon-a").css('visibility', 'visible');
+            $("icons").css('visibility', 'visible');
+            $(".nav").css('display', 'block');
+            $(".nav2").css('display', 'none');
+
+        });
+
+
+        // const button = document.getElementById("option");
+        // const list = document.getElementById("list");
+        // list.style.display = "none";
+        // button.addEventListener("click", (event) => {
+        //     if (list.style.display == "none") {
+        //         list.style.display == "block"
+        //     } else {
+        //         list.style.display == "none"
+        //     }
+
+        // });
+    </script>
+
+</body>
+
+</html>

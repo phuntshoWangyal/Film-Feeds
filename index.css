@@ -1,0 +1,743 @@
+
+:root {
+    --main-color: crimson;
+    --body-bg: #181616;
+    --box-bg: #221f1f;
+    --text-color: #ffffff;
+    --space-top: 30px;
+}
+
+#search ::placeholder {
+    color: white;
+}
+#footer-title {
+    margin-left: 1.8rem;
+}
+#hero-carousel {
+    padding-top: -2rem  ;
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: var(--body-bg);
+    color: var(--text-color);
+    padding-top: var(--nav-height);
+}
+
+a {
+    text-decoration: none;
+    color: unset;
+}
+
+img {
+    max-width: 100%;
+}
+#pic img {
+    height: 633px;
+}
+
+/* .main-color {
+    color: var(--main-color);
+} */
+
+.container {
+    max-width: 1920px;
+    padding: 0 40px;
+    margin: auto;
+}
+
+
+.nav-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99;
+    background-color: #000000;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--text-color);
+    height: var(--nav-height);
+}
+
+.nav a {
+    color: var(--text-color);
+}
+
+
+
+.nav-menu {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-menu li ~ li {
+    margin-left: 30px;
+}
+
+.nav-menu a {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.nav-menu a:hover {
+    color: var(--main-color);
+}
+
+
+.body-content .item-content-wraper .discuss-btn a{
+    color: white;
+    text-decoration: none;
+    
+}
+#latest-movies {
+    margin-right: 2rem;
+}
+#movie-request {
+    color: white;
+    padding-bottom: 2rem;
+    padding-top: 7rem;
+}
+#label-id {
+    color: white;
+}
+.body-content .item-content-wraper .discuss-btn {
+    margin-top: 2rem;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 20px;
+    width: 17rem;
+    height: 3rem;
+    border-radius: 10px;
+    transition: .3s ease background-color;
+}
+.body-content .item-content-wraper .discuss-btn:hover {
+   
+    background-color: crimson;
+     
+}
+#btn {
+    padding-top: 5px;
+}
+#nav-list {
+    color: white;
+    padding-right: 1rem;
+}
+#dropdown {
+    color: white;
+}
+
+/* .btn-hover::before {
+    z-index: 1;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-color: var(--main-color);
+    transition: 0.3s ease-in-out;
+}
+
+.btn-hover:hover::before {
+    width: 100%;
+} */
+
+
+
+.body {
+    padding-top: 40%;
+    position: relative;
+    overflow: hidden;
+}
+
+.body img {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.body-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--text-color);
+    display: flex;
+}
+
+.item-content-wraper {
+    padding-left: 5rem;
+    width: 40%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    
+}
+
+.item-content-wraper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+}
+
+.item-content-title {
+    font-size: 5rem;
+    line-height: 5rem;
+    font-weight: 900;
+}
+#community .section .container a{
+    text-decoration: none;
+    color: white;
+}
+
+.movie-infos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: calc(var(--space-top) / 2);
+}
+#movie-title {
+    text-decoration: none;
+}
+.movie-info {
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.movie-info span {
+    margin-left: 5px;
+}
+
+.movie-info i {
+    color: var(--main-color);
+}
+
+.movie-info ~ .movie-info {
+    margin-left: 5px;
+}
+
+.item-content-description {
+    font-size: 1.15rem;
+    margin-top: var(--space-top);
+    line-height: 1.5rem;
+}
+
+.item-action {
+    margin-top: var(--space-top);
+}
+
+.carousel-nav-center {
+    position: relative;
+    /* padding-top: -2rem; */
+}
+
+.carousel-nav-center .owl-nav button i {
+    font-size: 3rem;
+}
+
+.carousel-nav-center .owl-nav button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-nav-center .owl-nav .owl-prev {
+    position: absolute;
+    left: 5px;
+}
+
+.carousel-nav-center .owl-nav .owl-next {
+    position: absolute;
+    right: 5px;
+}
+
+.owl-nav button {
+    border: none;
+    outline: none;
+}
+
+.owl-nav button i {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+}
+
+.owl-nav button:hover i {
+    color: var(--main-color);
+}
+
+.top-down {
+    transform: translateY(-50px);
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s ease-in-out;
+}
+
+.delay-2 {
+    transition-delay: 0.2s;
+}
+
+.delay-4 {
+    transition-delay: 0.4s;
+}
+
+.delay-6 {
+    transition-delay: 0.6s;
+}
+
+.delay-8 {
+    transition-delay: 0.8s;
+}
+
+.owl-item.active .top-down {
+    transform: translateY(0);
+    visibility: visible;
+    opacity: 1;
+}
+
+/*community search start*/
+
+#community {
+    margin-top: -2rem;
+    background-image: linear-gradient(to bottom, black, black, black);
+    margin-bottom: -10rem;
+}
+.search {
+
+    height: 1100px;
+
+}
+
+#explore {
+    padding-top: 17rem;
+    padding-bottom: -10rem;
+    color: white;
+    font-size: 2.7rem;
+    padding-left: 4rem;
+}
+* {
+    box-sizing: border-box;
+  }
+  .search-btn {
+    margin-top: -4.7rem;
+    margin-bottom: 5rem;
+  }
+  .search-btn .text-btn {
+      height: 56px;
+
+  }
+  #icon-btn {
+      margin-top: 1rem;
+  }
+  .section-header {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-left: 4px solid var(--main-color);
+    display: flex;
+    align-items: center;
+}
+#community .section .container h1 {
+    color: white;
+}
+#community .section {
+    margin-top: -47rem;
+}
+  /* Style the search field */
+  form.search-btn input[type=text] {
+    padding: 10px;
+    font-size: 17px;
+    border: 1px solid grey;
+    float: left;
+    width: 28rem;
+    background: #f1f1f1;
+    margin-left: 40rem;
+  }
+  
+  /* Style the submit button */
+  form.search-btn button {
+    float: left;
+    width: 5rem;
+    padding: 10px;
+    margin-right: 10rem;
+    background: crimson;
+    color: white;
+    font-size: 17px;
+    border: 1px solid grey;
+    border-left: none; /* Prevent double borders */
+    cursor: pointer;
+  }
+  
+   form.search-btn button:hover {
+    background: crimson;
+  } 
+  
+  /* Clear floats */
+  form.search-btn::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+
+  #latest-movies .container .movie-item:hover img {
+      transform: scale(1.1)
+  }
+  #latest-movies .movie-item img {
+    transition: .3s ease transform;
+  }
+
+#latest-movies .container .movie-item-content .movie-item-title {
+    padding-top: 1.5rem;
+}
+#lunana {
+    height: 400px;
+}
+#batman {
+    height: 400px;
+}
+#Sonic{
+    height: 400px;
+}
+#strange{
+    height: 400px;
+}
+
+.feedback-container input[type=text], select, textarea {
+  
+    width: 60rem; /* Full width */
+    padding: 12px; /* Some padding */ 
+    border: 1px solid #ccc; /* Gray border */
+    border-radius: 4px; /* Rounded borders */
+    box-sizing: border-box; /* Make sure that padding and width stays in place */
+    margin-top: 6px; /* Add a top margin */
+    margin-bottom: 16px; /* Bottom margin */
+    resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+    
+  }
+  .feedback-container{
+      background-color: black;
+  }
+
+  .form-position{
+      position: relative;
+      width: 50%;
+      left: 23%;
+      
+  }
+
+  
+ 
+/*footer start*/
+#footer{
+    background-image: linear-gradient(to top, #212529, black, black);
+
+    grid-area: footer;
+    border-top: 10rem solid black;
+
+    
+  }
+  #footer .icons {
+      margin-right: 6rem;
+  }
+  #footer h1 {
+      color: white;
+  }
+  .icons ul li a{
+    color: white;
+    transition: color 0.3s;
+  }
+  
+  .icons ul li a:hover {
+    color: rgb(194, 194, 194);
+  }
+  
+  .ion-icon {
+    height: 2rem;
+  }
+  
+  .icons {
+    text-align: center;
+    padding: 5rem;
+    padding-bottom: 0;
+  
+  }
+  
+  .icons ul li {
+    display: inline-block;
+    padding: .5rem;
+  
+  }
+  
+  .footer_text {
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    padding-bottom: 2rem;
+  }
+  
+  .footer_text a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .footer_text a:hover {
+    color: rgb(194, 194, 194);
+  }
+  /* #footer {
+      margin-top: 20rem;
+  } */
+
+ 
+
+  /*footer end  */
+
+/* RESPONSIVE */
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1280px) {
+    html {
+        font-size: 14px;
+    }
+    /* #synopsis {
+        font-size: 10px;
+    }
+    #pic .spiderman-pic {
+        height: 400px;
+        width: fit-content;
+        
+    }
+    #pic1 .wanda{
+        height: 400px;
+    }
+    #movie-title .movie-item-title {
+        font-size: 10px
+    }
+    #movies{
+        height: 100px;
+    }
+    #pic1 {
+        border-bottom: black solid 6rem;
+    }
+    #community .search h1 {
+        margin-left: 2rem;
+        
+    }
+    #community .search .search-btn {
+        margin-left: 3.3rem;
+    } */
+    /* #latest-movies .container {
+        height: 600px;
+    } */
+
+    .body {
+        padding-top: 50%;
+    }
+
+    .item-content-wraper {
+        width: 50%;
+    }
+    /* #explore {
+        padding-top: 17rem;
+        padding-bottom: -10rem;
+        color: white;
+        font-size: 2.0rem;
+        padding-left: 4rem;
+    }
+    form.search-btn input[type=text] {
+        padding: 10px;
+        font-size: 12px;
+        border: 1px solid grey;
+        float: left;
+        width: 20rem;
+        background: #f1f1f1;
+        margin-left: 30rem;
+      }
+      .search-btn .text-btn {
+        height: 46px;
+  
+    }   */
+    #Sonic{
+        height: 400px;
+    }
+    #strange{
+        height: 400px;
+    }
+    #lunana {
+        height: 400px;
+    }
+    #batman {
+        height: 400px;
+    }
+    #icon-btn {
+        width: 20%;
+        height: auto;
+        
+
+    }
+    /* #pic img {
+        height: 400px;
+    } */
+}
+
+@media only screen and (max-width: 850px) {
+    
+    html {
+        font-size: 12px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .body {
+        height: max-content;
+        padding-top: unset;
+    }
+
+    .item-content-wraper {
+        width: 100%;
+        height: 100%;
+        padding-bottom: 20px;
+        padding-right: 5rem;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .body-content {
+        position: relative;
+
+    }
+
+    .body img {
+        height: 100%;
+    }
+
+    .item-content-title {
+        font-size: 3rem;
+    }
+
+    .hamburger-menu {
+        display: grid;
+    }
+
+    .nav-menu {
+        /* display: none; */
+        position: absolute;
+        top: 100%;
+        left: -100%;
+        background-color: #000000;
+        flex-direction: column;
+        width: 80%;
+        height: 100vh;
+        padding: 20px;
+        transition: 0.3s ease-in-out;
+    }
+
+    .nav-menu li {
+        margin: 10px 30px;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+    /* #explore {
+        padding-top: 17rem;
+        padding-bottom: -10rem;
+        color: white;
+        font-size: 1.4rem;
+        padding-left: 4rem;
+    }
+    form.search-btn input[type=text] {
+        padding: 10px;
+        font-size: 8px;
+        border: 1px solid grey;
+        float: left;
+        width: 15rem;
+        background: #f1f1f1;
+        margin-left: 24rem;
+      }
+      .search-btn .text-btn {
+        height: 34px;
+  
+    }   */
+    #lunana {
+        height: 400px;
+    }
+    #batman {
+        height: 400px;
+    }
+    #Sonic{
+        height: 400px;
+    }
+    #strange{
+        height: 400px;
+    }
+    #pic img {
+        height: fit-content;
+    }
+    /* #hero-carousel{
+        height: 350px;
+    } */
+
+    .body-content {
+        margin-top: 8rem;
+        
+    }
+    #community .search {
+        grid-template-columns: 1fr 1fr;
+        display: flex;
+        flex-direction: row;
+    }
+    .search-btn {
+        margin-top: 1rem;
+    }
+    #search-input {
+        margin-top: 28rem;
+        margin-left: -20rem;        
+    }
+    #icon-btn {
+        padding-bottom: 1rem;
+    }
+    form.search-btn button {
+        margin-top: -4.7rem;
+        margin-left: 5rem;
+        height: 57px;
+    }
+    #community .search h1 {
+        text-align: center;
+    }
+}
