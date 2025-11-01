@@ -85,8 +85,7 @@
                           <img src="images/account.png" style="height: 25px; background-color:white; border-radius: 10px;" alt="">
                       </a>
                       <ul class="dropdown-menu" style="margin-left: -6rem; width: 20px;" id="dropdown-menu"aria-labelledby="navbarDropdown">
-                          <li><a href="profile.html" class="dropdown-item" >View Profile</a></li>
-                          <hr>
+                        
                           <li><a href="index.php" class="dropdown-item">Log out</a></li>
                       </ul>
                   </li>
@@ -116,7 +115,7 @@
                                         <i class="bx bxs-star"></i>
                                         <span><?php
                                  $conn = mysqli_connect("localhost", "root", "", "rating_data");
-                                     $average = "SELECT AVG(rating) FROM spiderman_nwh_data1"; 
+                                     $average = "SELECT AVG(rating) FROM spiderman_nwh_data"; 
                                     
                                      $result1 = mysqli_query($conn, $average); 
                                      $row= mysqli_fetch_array($result1);

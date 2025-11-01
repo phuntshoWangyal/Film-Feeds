@@ -21,7 +21,7 @@ function myfun(){
     if (a.match(correct_way))
         true;
         else{
-            document.getElementById("message").innerHTML="only alphabet are allowed";
+            document.getElementById("message").innerHTML="only alphabets are allowed";
         }
 
 }

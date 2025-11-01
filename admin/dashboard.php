@@ -97,7 +97,7 @@
         <p class="logo">
             <span>F</span>ilm <span>F</span>eeds
         </p>
-        <a href="DashBoard.html" class="icon-a">Dashboard</a>
+        <a href="#" class="icon-a">Dashboard</a>
 
 
 
@@ -222,9 +222,8 @@
         <th>'.$Username.'</th>
         <td>'.$email.'</td>
         <td>'.$password.'</td>
-        <td>
-        <button class="btn btn-primary"><a href="update.php?updateid='.$id.'" class="text-light">Update</a></button>
-       </td>
+
+       
         <td>
     <button class="btn btn-danger"><a href="delete.php?deleteid='.$id.'" class="text-light">Delete</a></button>
    </td>

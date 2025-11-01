@@ -46,7 +46,7 @@
                 <a class="nav-link fs-5 mynav" href="About.html" id="nav-list">About</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 mynav" href="signin.html" id="nav-list">Sign in</a>
+                <a class="nav-link fs-5 mynav" href="signin.php" id="nav-list">Sign in</a>
               </li>
            
             </ul>

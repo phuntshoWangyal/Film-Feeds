@@ -42,7 +42,7 @@ var nameValidation=function(){
    {
     fullNameErr.innerHTML= alert("Name is required");
    }else if(!validFullName.test(fullNameValue)){
-     fullNameErr.innerHTML="Name must be only string without white spaces";
+     fullNameErr.innerHTML="Name must be only letters without white spaces";
    }else{
      fullNameErr.innerHTML="";
      return true;
@@ -92,7 +92,7 @@ function passwordValidated() {
     } else {
         form.classList.remove("valid");
         form.classList.add("invalid");
-        text.innerHTML = "require atleast 1 special character, 1 capital letter, 1 number along with more than 7 characters";
+        text.innerHTML = "Password must include atleast 1 uppercase letter, 1 number and be a minimum of 7 characters ";
         text.style.color = "red";
     }
     

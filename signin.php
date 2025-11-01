@@ -41,14 +41,7 @@ exit;
                     <h1>Welcome</h1>
                     <?php if(isset($_SESSION['error'])){ echo $_SESSION['error']; }?>
                     <form action="login.php" method="post">
-                        <!-- <div class="form-row px-4">
-                            <div class="offset-1 col-lg-10">
-                                <label for="email" class="form-label text-left">Email</label>
-                                <input type="email" class="form-control" id="email" placeholder="ENTER EMAIL">
-                                <span class="emailText"></span>
-                            </div>
-                            
-                        </div> -->
+                        
                         <center>
                             <div class="mb-3" id="cnt-login" style="width: 500px;">
                                 <label for="email" class="col-form-label" style="margin-right: 28.3rem;">Email</label>

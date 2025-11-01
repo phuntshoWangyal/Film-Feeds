@@ -38,7 +38,7 @@ if ( !isset($_POST['email'], $_POST['password']) ) {
 	// Could not get the data that should have been sent.
 	exit('Please fill both the username and password fields!');
 }
-if ($stmt = $con->prepare('SELECT username, password FROM registration WHERE email = ?')) {
+if ($stmt = $con->prepare('SELECT email, password FROM registration WHERE email = ?')) {
 	// Bind parameters (s = string, i = int, b = blob, etc), in our case the username is a string so we use "s"
 	$stmt->bind_param('s', $_POST['email']);
 	$stmt->execute();
